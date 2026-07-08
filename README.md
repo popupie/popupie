@@ -17,4 +17,4 @@
 **Languages:** TypeScript, JavaScript, Python, SQL, Dart  
 **Frontend:** React, Next.js, HTML, CSS, Flutter  
 **Backend and Cloud:** NestJS, Express.js, REST APIs, MongoDB, PostgreSQL, AWS, Linux, Docker, Cloudflare  
-**AI and Data:** LLM integration, machine learning, NLP, data analysis
+**AI and Data:** LLM integration, machine learning, NLP, time series forecasting, data analysis
