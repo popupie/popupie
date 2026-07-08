@@ -7,7 +7,7 @@
 ## About Me
 
 - Full-stack engineer with experience across frontend, backend, AI products, data analysis, and infrastructure.
-- Worked on Japan-related technology projects with the Cabinet Office of Japan, NTT DATA, and Kyoto Institute of Technology.
+- Master's student in Information Science at Kyoto Institute of Technology, with a B.Eng. in Computer Engineering from Kasetsart University.
 - Comfortable working in international teams and explaining technical ideas clearly.
 
 ## Tech Stack
