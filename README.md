@@ -8,7 +8,7 @@
 
 - Full-stack engineer with experience across frontend, backend, AI products, data analysis, and infrastructure.
 - Master's student in Information Science at Kyoto Institute of Technology, with a B.Eng. in Computer Engineering from Kasetsart University.
-- Comfortable working in international teams and explaining technical ideas clearly.
+- Enjoy collaborating with international teams and turning technical ideas into clear, practical outcomes.
 
 ## Tech Stack
 
