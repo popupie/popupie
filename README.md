@@ -1,16 +1,20 @@
-## Hi there 👋
+# Phakpoom ACHALANAN (Pong) | Full-Stack Engineer
 
-<!--
-**popupie/popupie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![GitHub](https://img.shields.io/badge/GitHub-popupie-181717?style=flat&logo=github)](https://github.com/popupie)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Phakpoom%20ACHALANAN-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/phakpoom-achalanan)
+[![Email](https://img.shields.io/badge/Email-phakpoom.ac%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:phakpoom.ac@gmail.com)
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full-stack engineer with experience across frontend, backend, AI products, data analysis, and infrastructure.
+- Worked on Japan-related technology projects with the Cabinet Office of Japan, NTT DATA, and Kyoto Institute of Technology.
+- Comfortable working in international teams and explaining technical ideas clearly.
+
+## Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nestjs,express,mongodb,postgres,aws,docker,linux,cloudflare,flutter)](https://github.com/tandpfun/skill-icons)
+
+**Languages:** TypeScript, JavaScript, Python, SQL, Dart  
+**Frontend:** React, Next.js, HTML, CSS, Flutter  
+**Backend and Cloud:** NestJS, Express.js, REST APIs, MongoDB, PostgreSQL, AWS, Linux, Docker, Cloudflare  
+**AI and Data:** LLM integration, machine learning, NLP, data analysis
